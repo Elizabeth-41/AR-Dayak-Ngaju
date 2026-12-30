@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static site: no framework, package manager or build step.
+# The site lives in this subfolder. Its own netlify.toml, which sets the
+# response headers, is loaded from there because it is the base directory.
+[build]
+  base = "pesona-dayak-ngaju-ar"
+  publish = "."
